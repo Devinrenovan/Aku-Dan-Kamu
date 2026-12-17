@@ -482,7 +482,7 @@ function renderUnlockedBirthday() {
                 <div class="envelope" id="envelope">
 
                     <div class="envelope-text">
-                        FOR YOU ♡
+                        UNTUK KAMU ♡
                     </div>
 
                 </div>
@@ -582,7 +582,7 @@ I love you sayang, hari ini, besok, dan selamanya. ♡
         setTimeout(() => {
             letter.classList.add("show");
 
-            hint.textContent = "A letter made with love, just for you. ♡";
+            hint.textContent = "Pelan - pelan aja yaa sayang bacanya, jangan sedih, ini sama kok kaya tahun tahun lalu ♡";
 
             letter.scrollIntoView({
                 behavior: "smooth",
