@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Video for You ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .video-page {
+            min-height: 100vh;
+            padding: 60px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .video-container {
+            width: 100%;
+            max-width: 850px;
+            margin: auto;
+            animation: videoAppear 1s ease;
+        }
+
+        .video-subtitle {
+            color: #9b78aa;
+            font-size: 14px;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .video-title {
+            font-family: 'Playfair Display', serif;
+            color: #68477c;
+            font-size: clamp(32px, 5vw, 48px);
+            margin-bottom: 15px;
+        }
+
+        .video-description {
+            color: #8d7898;
+            margin-bottom: 35px;
+            line-height: 1.8;
+        }
+
+        /* YOUTUBE VIDEO */
+
+        .birthday-video {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            display: block;
+            background: #241b2b;
+            border: 7px solid #fff;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(100, 65, 120, 0.15);
+        }
+
+        .video-note {
+            color: #967da2;
+            font-size: 14px;
+            margin-top: 25px;
+            line-height: 1.8;
+        }
+
+        .video-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 35px;
+        }
+
+        .video-button {
+            display: inline-block;
+            padding: 13px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .video-button.primary {
+            color: white;
+            background: #9670ad;
+        }
+
+        .video-button.secondary {
+            color: #80628f;
+            border: 1px solid #cbb4d8;
+            background: transparent;
+        }
+
+        .video-button:hover {
+            transform: translateY(-3px);
+            opacity: 0.85;
+        }
+
+        @keyframes videoAppear {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .video-page {
+                padding: 40px 18px;
+            }
+
+            .birthday-video {
+                border-width: 4px;
+                border-radius: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="video-page">
+        <div class="video-container">
+
+            <p class="video-subtitle">ADA SESUATU UCAPAN UNTUK KAMU</p>
+
+            <h1 class="video-title">
+                Satu lagi untuk kamu sayang ♡
+            </h1>
+
+            <p class="video-description">
+                Sedikit ucapan yang mungkin bisa bikin kamu bahagia.. 
+            </p>
+
+            <!-- YOUTUBE VIDEO -->
+            <iframe
+                class="birthday-video"
+                src="https://www.youtube.com/embed/2YSFY4br2UI"
+                title="A Special Birthday Message"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <p class="video-note">
+                Di tonton sampai habis yaa,
+                semoga video yang aku buat bisa bikin kamu senyum yaa. ♡
+            </p>
+
+            <div class="video-buttons">
+                <a href="birthday-2026.html" class="video-button secondary">
+                    ← Kembali ke Surat
+                </a>
+
+                <a href="journey-2025.html" class="video-button primary">
+                    Kembali ke Our Story ♡
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            document.body.classList.add("page-loaded");
+        });
+    </script>
+</body>
+</html>
