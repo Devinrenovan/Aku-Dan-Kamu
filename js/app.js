@@ -408,7 +408,7 @@ function renderJourney(year) {
                         </p>
 
                         <h2 class="memory-heading">
-                            Dear Sayang,
+                            Pacarku Shalfa,
                         </h2>
 
                         <p class="memory-story">
