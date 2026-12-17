@@ -38,7 +38,7 @@ const memories = {
         year: "2025",
         title: "Masih Bersama Lagi..",
         subtitle: "Merayakan bersama lagi di tempat yang tidak diperkirakan",
-        image: "assets/images/birthday-2025.jpg",
+        image: "assets/images/birthday-2025.jpeg",
         caption: "Batu dan air yang menyaksikan kita",
         story: "Ga kerasa ya beb udah 3 kali aku ngerayain ulang tahun kamu, di tahun ketiga kemarin aku ga bisa kasih apa apa. Lagi dan lagi kamu bisa ngertiin posisi aku. Sebagai ganti dari hadiah kamu, kamu ngajak aku jalan jalan ke curug yang dimana cuaca kala itu lagi ekstrim hahaha, kaki celana semua kena lumpur, rasa lelah semua terbayarkan ketika kita udah sampai curug nya. Ya walaupun ga bisa berenang sih wkwkwk.",
         note: "Kado yang tergantikan dengan jalan jalan."
