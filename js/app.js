@@ -504,7 +504,7 @@ Happy Birthday Ya Sayang! 💜
 
 Hari ini adalah hari yang spesial buat kamu, untuk seorang wanita seperti kamu, wanita yang kuat, wanita yang aku sering tinggal, wanita yang sekarang sudah bisa apa apa sendiri, wanita yang tidak takut apa apa lagi. Itu bisa terjadi karena seiring tambah nya usia kamu dan juga seiring berajalan nya waktu. Wanita hebat, wanita kuat.
 
-Sudah 4 tahun aku rayain ulang tahun bersama kamu, tapi rasanya selalu kurang atau bisa di bilang kurang sesuai sama ekspetasi aku, maaf untuk ulang tahun tahun ini sedikit berbeda dengan yang sebelum - sebelumnya.
+Sudah 5 tahun kamu rayain ulang tahun kamu bersama aku, tapi rasanya selalu kurang atau bisa di bilang kurang sesuai dengan ekspetasi aku, maaf untuk ulang tahun tahun ini sedikit berbeda dengan yang sebelum - sebelumnya.
 
 Tapi Aku mau ucapkan Terima kasih buat kamu yang udah ngertiin aku di kondisi apapun. Mungkin kalo ga sama kamu aku ga bisa kaya sekarang, atau jika aku sendiri aku jadi gatau takoyaki yang murah dan enak ada dimana wkwk. Jangan sungkan untuk suruh cowo kamu melakukan sesuatu yaa kalau kamu kesulitan.
 
